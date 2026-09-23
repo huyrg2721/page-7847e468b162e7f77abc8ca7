@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ebbe458aacbd7971c76fec7e",
+  "owner": "huyrg2721",
+  "repo": "page-7847e468b162e7f77abc8ca7",
+  "title": "小猪科技",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7847e468b162e7f77abc8ca7",
+      "a": "小猪科技",
+      "b": "机场官网线路发布页",
+      "entity": "小猪科技",
+      "brand": "小猪科技",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "1109c2e41d98f43ad6ff9cfd4b22d140a39debb7cdabbe2fd22ff7c09713540e",
+      "content": {
+        "primary_entity": "小猪科技",
+        "keyword1": "小猪科技",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端：Windows 与 macOS 可用 Clash 系列，iOS 与 Android 有 Shadowrocket、Surge 等常见选择。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "如需明确套餐边界，先对照流量、设备数和专线需求，再选择月付或年付。",
+          "AI_CLOSING_TITLE": "按需求选择小猪科技套餐",
+          "AI_DESCRIPTION": "，聚焦海外加速场景的订阅服务。套餐分为基础版、旗舰版与团队版：基础版每月 100GB 流量、3 台设备；旗舰版每月 300GB、5 台设备，含 IPLC 专线游戏加速优化；团队版每月 1000GB、20 台设备，支持企业定制路由。按年付分别为 ¥150、¥350 与 ¥850，适合个人、进阶玩家和小团队按需选择。",
+          "AI_FAQ_ANSWER_1": "基础版适合轻度浏览与基础流媒体；旗舰版流量与设备数更高，含 IPLC 专线，适合游戏和重度使用；团队版支持 20 台设备与企业路由，适合小团队。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台。多设备同时在线时，建议优先按人数和终端数量选择套餐。",
+          "AI_FAQ_ANSWER_3": "可以。三个套餐均提供月付与年付，年付分别为 ¥150、¥350、¥850，比按月支付更省。",
+          "AI_FAQ_ANSWER_4": "Windows 与 macOS 多使用 Clash 系列；iOS 常选 Shadowrocket、Surge；Android 可选 Clash for Android 或 v2rayNG。按客户端文档导入订阅即可。",
+          "AI_FAQ_ANSWER_5": "旗舰版含 IPLC 专线，面向游戏加速优化；团队版提供 VIP 专属高带宽节点，并支持企业定制路由，可结合业务需要选择。",
+          "AI_FAQ_INTRO": "套餐选择、设备数量与订阅周期。",
+          "AI_FAQ_QUESTION_1": "三个套餐分别适合什么场景？",
+          "AI_FAQ_QUESTION_2": "每个套餐支持几台设备在线？",
+          "AI_FAQ_QUESTION_3": "可以按月付或按年付吗？",
+          "AI_FAQ_QUESTION_4": "不同设备应该选哪个客户端？",
+          "AI_FAQ_QUESTION_5": "游戏加速或团队使用选哪个套餐？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐配置、设备规模和开通周期三个角度衡量是否合适。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/3 台，旗舰版 300GB/5 台，团队版 1000GB/20 台，按用量与设备数对号入座。",
+          "AI_FEATURE_TEXT_2": "旗舰版提供 IPLC 专线游戏加速优化，团队版支持 VIP 高带宽节点与企业定制路由。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付分别为 ¥150、¥350、¥850，适合稳定长期使用的用户。",
+          "AI_FEATURE_TITLE_1": "套餐对比",
+          "AI_FEATURE_TITLE_2": "专线与节点",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "先确定使用场景，再看适配要求，最后按客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "小猪科技提供面向海外访问的加速订阅服务，套餐覆盖基础版、旗舰版与团队版，可根据流量、设备数量和专线需求选择。支持常见桌面与移动客户端，按年付更划算。",
+          "AI_HERO_SUBTITLE": "个人到团队的多档订阅选择",
+          "AI_HIGHLIGHT_1": "基础版 100GB/月，支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 300GB/月，含 IPLC 专线",
+          "AI_HIGHLIGHT_3": "团队版 1000GB/月，支持 20 台设备",
+          "AI_PLANS_INTRO": "从基础版到团队版，按流量、设备数与专线需求挑选。",
+          "AI_PLANS_TITLE": "套餐选择",
+          "AI_STEP_TEXT_1": "确认主要用途是流媒体、游戏加速还是团队办公，据此确定需要的流量和节点类型。",
+          "AI_STEP_TEXT_2": "核对设备数量、操作系统与路由器支持情况，确保订阅能覆盖手头终端。",
+          "AI_STEP_TEXT_3": "选择对应客户端，参照其文档导入订阅信息，完成基础连接配置。",
+          "AI_STEP_TITLE_1": "明确使用场景",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "按需选择加速套餐"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "lishuiai.cn",
+    "host": "lishuiai.cn"
+  },
+  "file_hashes": {
+    "index.html": "e05536668b6009b47e54b4c6ac6245c9984482170f5902dca38c53dcdaa24482",
+    "sitemap.xml": "6af6f19b1fb3238ab026d0b0e79a4a86750f82a2530bd72ca016cccfda396e50",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a8b710669e054ea2de3969071722d4aaa896eabb9e92b3019b5b2a150e351c6e",
+    "robots.txt": "a365c1417ef86a4189f67de2be6601c1ad3d20c7c6b85f20e0727d2da00609ee",
+    "6a32b87f2b12075f7bfff9df35057c67.txt": "a42e75e9e5778bcab89d2cb8c4a4851bbd8b68055ba1de8c4132b5396786b546"
+  },
+  "revision": "6331709a7766a8d3fba7a87639915a8959d36469419b50db2c543a3084466483"
+}
